@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Salaries, 'Basis' nghĩa là gì?",
+    "options": ["Cơ sở, nền tảng", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Benefit' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động lại", "Kháng nghị", "Phúc lợi, lợi ích"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Salaries, 'Compensate' nghĩa là gì?",
+    "options": ["Đền bù", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Delicate' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Tinh tế, nhạy bén", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Eligible' nghĩa là gì?",
+    "options": ["Tránh né", "Khởi động lại", "Kháng nghị", "Đủ tư cách, đủ điều kiện"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Salaries, 'Negotiate' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Đàm phán, thương lượng", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Raise' nghĩa là gì?",
+    "options": ["Tăng lương", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Retire' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động lại", "Kháng nghị", "Nghỉ hưu"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Salaries, 'Wage' nghĩa là gì?",
+    "options": ["Khởi động", "Tiền công, tiền lương", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Promotions, 'Achieve' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Đạt được, giành được", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Contribute' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động", "Kháng nghị", "Đóng góp, góp phần"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Promotions, 'Dedication' nghĩa là gì?",
+    "options": ["Sự cống hiến", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Promotions, 'Look forward to' nghĩa là gì?",
+    "options": ["Khởi động", "Mong đợi, trông chờ", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Promotions, 'Loyal' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Trung thành", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Merit' nghĩa là gì?",
+    "options": ["Khởi động", "Xứng đáng, công lao", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Promotions, 'Obvious' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động lại", "Rõ ràng, hiển nhiên", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Productivity' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động", "Kháng nghị", "Năng suất"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Promotions, 'Promote' nghĩa là gì?",
+    "options": ["Khởi động", "Thăng chức, quảng bá", "Kháng nghị", "So sánh"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Promotions, 'Recognition' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động lại", "Sự công nhận", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Value' nghĩa là gì?",
+    "options": ["Khởi động", "Giá trị", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  }
+]

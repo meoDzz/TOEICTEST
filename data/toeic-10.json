@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Promotions, 'Achievement' nghĩa là gì?",
+    "options": ["Kháng nghị", "Thành tích, thành tựu", "Khởi động", "Tránh né"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Promotions, 'Appreciation' nghĩa là gì?",
+    "options": ["Sự cảm kích, đánh giá cao", "Khởi động lại", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Promotions, 'Dedicate' nghĩa là gì?",
+    "options": ["Khởi động", "Kháng nghị", "Cống hiến", "So sánh"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Eligible' nghĩa là gì?",
+    "options": ["Đủ điều kiện", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Promotions, 'Encourage' nghĩa là gì?",
+    "options": ["Khởi động", "Khuyến khích", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Promotions, 'Look back on' nghĩa là gì?",
+    "options": ["Nhìn lại, hồi tưởng", "Khởi động lại", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Promotions, 'Pension' nghĩa là gì?",
+    "options": ["Khởi động", "Kháng nghị", "Lương hưu", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Praise' nghĩa là gì?",
+    "options": ["Ca ngợi, khen ngợi", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Promotions, 'Recognition' nghĩa là gì?",
+    "options": ["Khởi động lại", "Kháng nghị", "Sự công nhận", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Reward' nghĩa là gì?",
+    "options": ["Khởi động", "Kháng nghị", "Phần thưởng", "So sánh"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Promotions, 'Value' nghĩa là gì?",
+    "options": ["Giá trị", "Kháng nghị", "Khởi động", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Income' nghĩa là gì?",
+    "options": ["Khởi động lại", "Thu nhập", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Salaries, 'Payroll' nghĩa là gì?",
+    "options": ["Bảng lương", "Kháng nghị", "Khởi động", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Position' nghĩa là gì?",
+    "options": ["Chức vụ, vị trí", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Promote' nghĩa là gì?",
+    "options": ["Khởi động lại", "Kháng nghị", "Thăng chức", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Retirement' nghĩa là gì?",
+    "options": ["Kháng nghị", "Nghỉ hưu", "Khởi động", "So sánh"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Salaries, 'Vacancy' nghĩa là gì?",
+    "options": ["Khởi động", "Kháng nghị", "Vị trí trống", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Welfare' nghĩa là gì?",
+    "options": ["Khởi động", "Phúc lợi", "Kháng nghị", "Tránh né"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Salaries, 'Workforce' nghĩa là gì?",
+    "options": ["Lực lượng lao động", "Kháng nghị", "Khởi động", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Yield' nghĩa là gì?",
+    "options": ["Khởi động lại", "Kháng nghị", "Tạo ra, mang lại", "So sánh"],
+    "answer": 2
+  }
+]

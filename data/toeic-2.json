@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Warranties, 'Consequence' nghĩa là gì?",
+    "options": ["Bảo đảm", "Hậu quả, kết quả", "Nghĩa vụ", "So sánh"],
+    "answer": 1
+  },
+  {
+    "question": "Từ 'Expire' có nghĩa là gì?",
+    "options": ["Tiêu dùng", "Trì hoãn", "Hết hạn", "Đáp ứng"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Warranties, 'Promise' nghĩa là gì?",
+    "options": ["Hứa hẹn, cam đoan", "Đảm bảo", "Tái phát", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Từ 'Reputation' có nghĩa là gì?",
+    "options": ["Khởi động", "Đề nghị", "Danh tiếng", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Business Planning, 'Address' có nghĩa là gì?",
+    "options": ["Kháng nghị", "Địa chỉ", "Thuyết phục", "Đề cập, hướng tới"],
+    "answer": 3
+  },
+  {
+    "question": "Từ 'Demonstration' nghĩa là gì?",
+    "options": ["Chứng minh, giải thích", "Lặp lại", "Kháng nghị", "Trì hoãn"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Conferences, 'Arrangement' nghĩa là gì?",
+    "options": ["Tổ chức", "Sự tổ chức, sắp xếp", "Lựa chọn", "Đáp ứng"],
+    "answer": 1
+  },
+  {
+    "question": "Từ 'Register' có nghĩa là gì?",
+    "options": ["Khởi động lại", "Sao chép", "Đăng ký, ghi vào sổ", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Computers, 'Allocate' nghĩa là gì?",
+    "options": ["Chỉ định, phân bổ", "Hiển thị", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Từ 'Duplicate' nghĩa là gì?",
+    "options": ["Khởi động", "Đáp ứng", "Cung cấp", "Tạo bản sao"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Computers, 'Failure' nghĩa là gì?",
+    "options": ["Thất bại", "Cảnh báo", "Tắt máy", "Kháng nghị"],
+    "answer": 0
+  },
+  {
+    "question": "Từ 'Search' nghĩa là gì?",
+    "options": ["Đề xuất", "Tìm kiếm", "Đặc điểm", "So sánh"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Office Technology, 'Capacity' nghĩa là gì?",
+    "options": ["Thành lập", "Khả năng tái phát", "Sức chứa, khả năng", "Sự cố"],
+    "answer": 2
+  },
+  {
+    "question": "Từ 'Durable' nghĩa là gì?",
+    "options": ["Chứng minh", "Trì hoãn", "Giảm bớt", "Bền bỉ, lâu dài"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Office Technology, 'Initiative' nghĩa là gì?",
+    "options": ["Kháng nghị", "Sự khởi đầu, sáng kiến", "Xếp hạng", "Tái phát"],
+    "answer": 1
+  },
+  {
+    "question": "Từ 'Physically' nghĩa là gì?",
+    "options": ["Khởi động lại", "Sự cố", "Trì hoãn", "Thuộc về thể chất"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Office Technology, 'Provider' nghĩa là gì?",
+    "options": ["Người tiêu dùng", "Nhà cung cấp", "Đặc điểm", "Kháng nghị"],
+    "answer": 1
+  },
+  {
+    "question": "Từ 'Recur' nghĩa là gì?",
+    "options": ["Khả năng", "Xếp hạng đầu", "Tái diễn, lặp lại", "Đáp ứng"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Office Technology, 'Stay on top of' nghĩa là gì?",
+    "options": ["Xếp hạng đầu", "Tránh né", "Giảm bớt", "Theo dõi sát, nắm bắt"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Office Technology, 'Stock' nghĩa là gì?",
+    "options": ["Hàng hóa", "Kho dự trữ", "Khả năng", "Sự cố"],
+    "answer": 1
+  }
+]

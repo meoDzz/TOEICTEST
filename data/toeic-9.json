@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Applying, 'Confidence' nghĩa là gì?",
+    "options": ["Sự tự tin", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Expert' nghĩa là gì?",
+    "options": ["Tránh né", "Khởi động", "Kháng nghị", "Chuyên gia"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Applying, 'Present' nghĩa là gì?",
+    "options": ["Trình bày", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Weakness' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động lại", "Điểm yếu", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Hiring, 'Conduct' nghĩa là gì?",
+    "options": ["Tiến hành, cư xử", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Hiring, 'Generate' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động", "Kháng nghị", "Tạo ra, sản xuất"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Hiring, 'Hire' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Thuê, mướn", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Hiring, 'Keep up with' nghĩa là gì?",
+    "options": ["Theo kịp, bắt kịp", "Khởi động lại", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Hiring, 'Mentor' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Người cố vấn", "So sánh"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Hiring, 'On track' nghĩa là gì?",
+    "options": ["Khởi động", "Đúng hướng, đúng kế hoạch", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Hiring, 'Reject' nghĩa là gì?",
+    "options": ["Tránh né", "Khởi động lại", "Kháng nghị", "Từ chối"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Hiring, 'Set up' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Thiết lập", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Hiring, 'Training' nghĩa là gì?",
+    "options": ["Đào tạo", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Hiring, 'Update' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động lại", "Cập nhật", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Compensation' nghĩa là gì?",
+    "options": ["Tiền bồi thường", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Salaries, 'Delicate' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Tinh tế, nhạy cảm", "So sánh"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Eligible' nghĩa là gì?",
+    "options": ["Khởi động lại", "Đủ điều kiện", "Kháng nghị", "Tránh né"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Salaries, 'Negotiation' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Đàm phán", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Salaries, 'Vested' nghĩa là gì?",
+    "options": ["Được trao quyền", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Promotions, 'Merit' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động lại", "Công lao, thành tích", "Đảm bảo"],
+    "answer": 2
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Office Procedures, 'Code' nghĩa là gì?",
+    "options": ["Quy tắc, luật lệ", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Procedures, 'Expose' nghĩa là gì?",
+    "options": ["Phơi bày, để lộ", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Procedures, 'Outdated' nghĩa là gì?",
+    "options": ["Lỗi thời, hết hạn sử dụng", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Procedures, 'Practice' nghĩa là gì?",
+    "options": ["Thực hành, rèn luyện", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Procedures, 'Reinforce' nghĩa là gì?",
+    "options": ["Tăng cường, củng cố", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Popularity' nghĩa là gì?",
+    "options": ["Sự phổ biến", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Process' nghĩa là gì?",
+    "options": ["Quy trình, xử lý", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Replace' nghĩa là gì?",
+    "options": ["Thay thế", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Skill' nghĩa là gì?",
+    "options": ["Kỹ năng", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Storage' nghĩa là gì?",
+    "options": ["Lưu trữ", "Khởi động lại", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Complication' nghĩa là gì?",
+    "options": ["Phức tạp", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Fold' nghĩa là gì?",
+    "options": ["Gấp lại", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Layout' nghĩa là gì?",
+    "options": ["Bố cục, cách trình bày", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Petition' nghĩa là gì?",
+    "options": ["Đơn, kiến nghị", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Revise' nghĩa là gì?",
+    "options": ["Sửa lại, chỉnh sửa", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Candidate' nghĩa là gì?",
+    "options": ["Ứng viên", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Match' nghĩa là gì?",
+    "options": ["Phù hợp", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Profile' nghĩa là gì?",
+    "options": ["Hồ sơ, lý lịch", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Ability' nghĩa là gì?",
+    "options": ["Khả năng", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Background' nghĩa là gì?",
+    "options": ["Nền tảng, kiến thức, kinh nghiệm", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  }
+]

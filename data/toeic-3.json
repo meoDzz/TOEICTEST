@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Contracts, 'Abide by' nghĩa là gì?",
+    "options": ["So sánh", "Tuân theo, chịu theo", "Đảm bảo", "Hủy bỏ"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Contracts, 'Agreement' nghĩa là gì?",
+    "options": ["Thỏa thuận", "Khởi động", "Tiêu dùng", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Contracts, 'Assurance' nghĩa là gì?",
+    "options": ["Nghĩa vụ", "Đề nghị", "Đảm bảo, chắc chắn", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Contracts, 'Cancellation' nghĩa là gì?",
+    "options": ["So sánh", "Thành lập", "Đánh giá", "Hủy bỏ"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Contracts, 'Determine' nghĩa là gì?",
+    "options": ["Khởi động", "Xác định, quyết định", "Cung cấp", "Tái phát"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Marketing, 'Attract' nghĩa là gì?",
+    "options": ["Thu hút", "Tiêu dùng", "Đảm bảo", "Kháng nghị"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Marketing, 'Compare' nghĩa là gì?",
+    "options": ["Khởi động", "Cung cấp", "So sánh", "Người tiêu dùng"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Marketing, 'Compete' nghĩa là gì?",
+    "options": ["Tái phát", "Thành lập", "Tránh né", "Cạnh tranh"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Marketing, 'Inspire' nghĩa là gì?",
+    "options": ["Đáp ứng", "Truyền cảm hứng", "Khởi động", "Bảo hành"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Warranties, 'Cover' nghĩa là gì?",
+    "options": ["Tái phát", "Kháng nghị", "Khởi động", "Bao gồm, bảo hiểm"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Warranties, 'Protect' nghĩa là gì?",
+    "options": ["Trì hoãn", "Bảo vệ", "So sánh", "Khởi động"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Warranties, 'Require' nghĩa là gì?",
+    "options": ["Cung cấp", "Đảm bảo", "Yêu cầu", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Business Planning, 'Avoid' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Đề nghị", "Tránh, ngăn ngừa"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Business Planning, 'Evaluate' nghĩa là gì?",
+    "options": ["Cạnh tranh", "Xác định", "Đánh giá", "Tránh né"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Business Planning, 'Gather' nghĩa là gì?",
+    "options": ["Khởi động", "Tập hợp, thu thập", "Kháng nghị", "Cung cấp"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Business Planning, 'Offer' nghĩa là gì?",
+    "options": ["Đề nghị, cung cấp", "Thành lập", "Khởi động", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Business Planning, 'Strategy' nghĩa là gì?",
+    "options": ["Đánh giá", "Tránh né", "Kháng nghị", "Chiến lược"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Conferences, 'Accommodate' nghĩa là gì?",
+    "options": ["Tái phát", "Cung cấp chỗ ở, giúp đỡ", "Khởi động", "Cung cấp"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Conferences, 'Association' nghĩa là gì?",
+    "options": ["So sánh", "Kháng nghị", "Người tiêu dùng", "Hiệp hội, tổ chức"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Conferences, 'Hold' nghĩa là gì?",
+    "options": ["Khởi động lại", "Tổ chức, cầm nắm", "Đảm bảo", "Xếp hạng"],
+    "answer": 1
+  }
+]

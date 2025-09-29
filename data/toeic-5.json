@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Office Procedures, 'Appreciate' nghĩa là gì?",
+    "options": ["Hiểu rõ giá trị, biết ơn", "Kháng nghị", "Khởi động", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Procedures, 'Bring in' nghĩa là gì?",
+    "options": ["Tuyển dụng, thu hút", "Tránh né", "Khởi động", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Procedures, 'Casual' nghĩa là gì?",
+    "options": ["Bình thường, tình cờ", "Khởi động", "Kháng nghị", "Thành lập"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Facilitate' nghĩa là gì?",
+    "options": ["Làm cho dễ dàng hơn", "Khởi động", "So sánh", "Kháng nghị"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Network' nghĩa là gì?",
+    "options": ["Mạng lưới", "Đề nghị", "Khởi động", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Electronics, 'Revolution' nghĩa là gì?",
+    "options": ["Cuộc cách mạng", "Khởi động lại", "Tránh né", "Kháng nghị"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Assemble' nghĩa là gì?",
+    "options": ["Tập hợp, thu thập", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Complication' nghĩa là gì?",
+    "options": ["Phức tạp", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Correspondence, 'Mention' nghĩa là gì?",
+    "options": ["Đề cập đến", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Abundant' nghĩa là gì?",
+    "options": ["Nhiều, phong phú", "Kháng nghị", "Khởi động", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Accomplishment' nghĩa là gì?",
+    "options": ["Thành tựu, thành tích", "Khởi động lại", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Candidate' nghĩa là gì?",
+    "options": ["Ứng cử viên", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Qualification' nghĩa là gì?",
+    "options": ["Trình độ, năng lực", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Job Advertising, 'Recruit' nghĩa là gì?",
+    "options": ["Tuyển dụng", "Khởi động lại", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Applicant' nghĩa là gì?",
+    "options": ["Người xin việc", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Confidence' nghĩa là gì?",
+    "options": ["Sự tự tin", "Khởi động", "Kháng nghị", "So sánh"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Applying, 'Weakness' nghĩa là gì?",
+    "options": ["Điểm yếu", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Hiring, 'Conduct' nghĩa là gì?",
+    "options": ["Tiến hành, cư xử", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Hiring, 'Generate' nghĩa là gì?",
+    "options": ["Tạo ra, sản xuất", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Hiring, 'Hire' nghĩa là gì?",
+    "options": ["Thuê, mướn", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  }
+]

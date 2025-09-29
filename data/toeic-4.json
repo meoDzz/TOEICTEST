@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Trong Conferences, 'Overcrowded' nghĩa là gì?",
+    "options": ["Quá đông", "Khởi động", "Kháng nghị", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Conferences, 'Select' nghĩa là gì?",
+    "options": ["Tránh né", "Cung cấp", "Khởi động lại", "Lựa chọn"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Conferences, 'Session' nghĩa là gì?",
+    "options": ["Khởi động", "Phiên họp, buổi họp", "Đáp ứng", "Tránh né"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Conferences, 'Take part in' nghĩa là gì?",
+    "options": ["Thành lập", "Khởi động lại", "Kháng nghị", "Tham gia"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Computers, 'Access' nghĩa là gì?",
+    "options": ["Truy cập", "So sánh", "Khởi động", "Người tiêu dùng"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Computers, 'Delete' nghĩa là gì?",
+    "options": ["Khởi động", "Xóa", "Bảo hành", "Đảm bảo"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Computers, 'Display' nghĩa là gì?",
+    "options": ["Đáp ứng", "Khởi động lại", "Kháng nghị", "Hiển thị"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Computers, 'Duplicate' nghĩa là gì?",
+    "options": ["Khởi động", "Đề nghị", "Sao chép", "Kháng nghị"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Computers, 'Fail' nghĩa là gì?",
+    "options": ["Người tiêu dùng", "Tránh né", "Khởi động", "Thất bại"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Computers, 'Figure out' nghĩa là gì?",
+    "options": ["Khởi động", "Kháng nghị", "Hiểu ra, tìm ra", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Computers, 'Ignore' nghĩa là gì?",
+    "options": ["Phớt lờ, bỏ qua", "Đảm bảo", "So sánh", "Khởi động"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Computers, 'Search' nghĩa là gì?",
+    "options": ["So sánh", "Khởi động lại", "Đáp ứng", "Tìm kiếm"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Computers, 'Shut down' nghĩa là gì?",
+    "options": ["Kháng nghị", "Khởi động", "Tắt máy", "Đảm bảo"],
+    "answer": 2
+  },
+  {
+    "question": "Trong Computers, 'Warning' nghĩa là gì?",
+    "options": ["Cảnh báo", "Khởi động lại", "Tránh né", "Đảm bảo"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Technology, 'Affordable' nghĩa là gì?",
+    "options": ["Kháng nghị", "Phải chăng, vừa phải", "Khởi động", "Tránh né"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Office Technology, 'As needed' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động", "Kháng nghị", "Khi cần"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Office Technology, 'Be in charge of' nghĩa là gì?",
+    "options": ["Chịu trách nhiệm", "Khởi động", "Kháng nghị", "Đáp ứng"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Technology, 'Capacity' nghĩa là gì?",
+    "options": ["Đảm bảo", "Khởi động lại", "So sánh", "Sức chứa, khả năng"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Office Technology, 'Durable' nghĩa là gì?",
+    "options": ["Bền bỉ, lâu dài", "Khởi động", "Kháng nghị", "Tránh né"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Office Technology, 'Initiative' nghĩa là gì?",
+    "options": ["Khởi động lại", "Sáng kiến", "Kháng nghị", "Đảm bảo"],
+    "answer": 1
+  }
+]

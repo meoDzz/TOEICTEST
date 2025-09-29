@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Trong Contracts, 'Engage' có nghĩa là gì?",
+    "options": ["Thu hút", "Đánh giá", "Bảo đảm", "Tham gia, cam kết"],
+    "answer": 3
+  },
+  {
+    "question": "Từ 'Establish' nghĩa là gì?",
+    "options": ["Thành lập", "So sánh", "Đảm bảo", "Đề xuất"],
+    "answer": 0
+  },
+  {
+    "question": "Trong Contracts, 'Obligate' nghĩa là gì?",
+    "options": ["Đánh giá", "Bắt buộc, ép buộc", "Tiêu dùng", "Thành lập"],
+    "answer": 1
+  },
+  {
+    "question": "Từ 'Resolve' nghĩa là gì?",
+    "options": ["Người cung cấp", "So sánh", "Giải quyết, quyết định", "Đề xuất"],
+    "answer": 2
+  },
+  {
+    "question": "Từ 'Specify' có nghĩa là gì?",
+    "options": ["Cạnh tranh", "Đề nghị", "Khởi động", "Định rõ, ghi rõ"],
+    "answer": 3
+  },
+  {
+    "question": "Trong Marketing, 'Convince' có nghĩa là gì?",
+    "options": ["Thuyết phục", "Đề nghị", "Tránh né", "Đáp ứng"],
+    "answer": 0
+  },
+  {
+    "question": "Từ 'Current' trong Marketing nghĩa là gì?",
+    "options": ["Trì hoãn", "So sánh", "Đặt hàng", "Hiện tại, thịnh hành"],
+    "answer": 3
+  },
+  {
+    "question": "Từ 'Fad' nghĩa là gì?",
+    "options": ["Chiến lược", "Mốt nhất thời", "Đặc điểm", "Chứng minh"],
+    "answer": 1
+  },
+  {
+    "question": "Trong Marketing, 'Productive' nghĩa là gì?",
+    "options": ["Hủy bỏ", "Sản xuất", "Trì hoãn", "Có năng suất, hiệu quả"],
+    "answer": 3
+  },
+  {
+    "question": "Từ 'Warranty' nghĩa là gì?",
+    "options": ["Bảo hành", "Đặc điểm", "Thành lập", "Kháng nghị"],
+    "answer": 0
+  }
+]
